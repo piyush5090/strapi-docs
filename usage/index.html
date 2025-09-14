@@ -1,0 +1,1085 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../dam/">
+      
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.18">
+    
+    
+      
+        <title>Usage guide - StrapI Docs</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.7e37652d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../css/custom.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#part-1-first-time-setup-local-environment" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="StrapI Docs" class="md-header__button md-logo" aria-label="StrapI Docs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            StrapI Docs
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Usage guide
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="StrapI Docs" class="md-nav__button md-logo" aria-label="StrapI Docs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    StrapI Docs
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../features/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Features guide
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Our Project
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            Our Project
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dam/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Overview
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    Usage guide
+    
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    Usage guide
+    
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#part-1-first-time-setup-local-environment" class="md-nav__link">
+    <span class="md-ellipsis">
+      Part 1: First-Time Setup (Local Environment)
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Part 1: First-Time Setup (Local Environment)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#step-1-prerequisites" class="md-nav__link">
+    <span class="md-ellipsis">
+      Step 1: Prerequisites:
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-2-get-the-project-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      Step 2: Get the Project Code:
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-3-configure-the-environment-env-file" class="md-nav__link">
+    <span class="md-ellipsis">
+      Step 3: Configure the Environment (.env file):
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-4-create-your-data-folders" class="md-nav__link">
+    <span class="md-ellipsis">
+      Step 4: Create Your Data Folders
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-5-start-strapi" class="md-nav__link">
+    <span class="md-ellipsis">
+      Step 5: Start Strapi
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#part-2-using-our-dam-digital-asset-manager" class="md-nav__link">
+    <span class="md-ellipsis">
+      Part 2: Using our DAM (Digital asset manager):
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Part 2: Using our DAM (Digital asset manager):">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#specify-location-to-store-digital-assets-media" class="md-nav__link">
+    <span class="md-ellipsis">
+      Specify Location to store digital-assets (media)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#manual-uploads" class="md-nav__link">
+    <span class="md-ellipsis">
+      Manual Uploads:
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#automated-ingest-script" class="md-nav__link">
+    <span class="md-ellipsis">
+      Automated Ingest Script:
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#part-3-the-api-endpoint-guide" class="md-nav__link">
+    <span class="md-ellipsis">
+      Part 3: The API Endpoint Guide:
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Part 3: The API Endpoint Guide:">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#setup-for-all-requests" class="md-nav__link">
+    <span class="md-ellipsis">
+      Setup for all requests:
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#powerful-queries" class="md-nav__link">
+    <span class="md-ellipsis">
+      Powerful Queries:
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#custom-bulk-operations" class="md-nav__link">
+    <span class="md-ellipsis">
+      Custom Bulk Operations:
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#automated-script-example-using-pexels-as-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      Automated Script example using Pexels as example:
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#part-1-first-time-setup-local-environment" class="md-nav__link">
+    <span class="md-ellipsis">
+      Part 1: First-Time Setup (Local Environment)
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Part 1: First-Time Setup (Local Environment)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#step-1-prerequisites" class="md-nav__link">
+    <span class="md-ellipsis">
+      Step 1: Prerequisites:
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-2-get-the-project-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      Step 2: Get the Project Code:
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-3-configure-the-environment-env-file" class="md-nav__link">
+    <span class="md-ellipsis">
+      Step 3: Configure the Environment (.env file):
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-4-create-your-data-folders" class="md-nav__link">
+    <span class="md-ellipsis">
+      Step 4: Create Your Data Folders
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-5-start-strapi" class="md-nav__link">
+    <span class="md-ellipsis">
+      Step 5: Start Strapi
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#part-2-using-our-dam-digital-asset-manager" class="md-nav__link">
+    <span class="md-ellipsis">
+      Part 2: Using our DAM (Digital asset manager):
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Part 2: Using our DAM (Digital asset manager):">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#specify-location-to-store-digital-assets-media" class="md-nav__link">
+    <span class="md-ellipsis">
+      Specify Location to store digital-assets (media)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#manual-uploads" class="md-nav__link">
+    <span class="md-ellipsis">
+      Manual Uploads:
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#automated-ingest-script" class="md-nav__link">
+    <span class="md-ellipsis">
+      Automated Ingest Script:
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#part-3-the-api-endpoint-guide" class="md-nav__link">
+    <span class="md-ellipsis">
+      Part 3: The API Endpoint Guide:
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Part 3: The API Endpoint Guide:">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#setup-for-all-requests" class="md-nav__link">
+    <span class="md-ellipsis">
+      Setup for all requests:
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#powerful-queries" class="md-nav__link">
+    <span class="md-ellipsis">
+      Powerful Queries:
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#custom-bulk-operations" class="md-nav__link">
+    <span class="md-ellipsis">
+      Custom Bulk Operations:
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#automated-script-example-using-pexels-as-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      Automated Script example using Pexels as example:
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+  <h1>Usage guide</h1>
+
+<h2 id="part-1-first-time-setup-local-environment"><strong>Part 1: First-Time Setup (Local Environment)</strong><a class="headerlink" href="#part-1-first-time-setup-local-environment" title="Permanent link">&para;</a></h2>
+<p>This section covers how to get the project running on a new computer.</p>
+<h3 id="step-1-prerequisites"><strong>Step 1: Prerequisites:</strong><a class="headerlink" href="#step-1-prerequisites" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Install Node.js: Ensure you have Node.js (version 18 or higher) installed.</li>
+<li>Install a Database Server: Install either <strong>PostgreSQL</strong> or <strong>MySQL</strong> on your computer. This guide will use PostgreSQL as the primary example or we can go with default <strong>SQLite</strong> database.</li>
+<li>Create an Empty Database: Using a tool like pgAdmin (for PostgreSQL) or MySQL Workbench, connect to your database server and create a new, empty database. For example, name it dam_db (if using postgrSQL or MySQL for a standard practice).</li>
+</ol>
+<hr />
+<h3 id="step-2-get-the-project-code"><strong>Step 2: Get the Project Code:</strong><a class="headerlink" href="#step-2-get-the-project-code" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Place your Strapi project folder (e.g., dam-postgres or dam-sqlite or dam-project) onto your computer by extracting it from a zip file or cloning from the Github repo.</li>
+<li>Open a terminal inside that folder and run npm install to install all the necessary dependencies.</li>
+</ol>
+<hr />
+<h3 id="step-3-configure-the-environment-env-file"><strong>Step 3: Configure the Environment (.env file):</strong><a class="headerlink" href="#step-3-configure-the-environment-env-file" title="Permanent link">&para;</a></h3>
+<p>The .env file is your project's control panel. It tells Strapi how to connect to your database.</p>
+<ol>
+<li>
+<p>In your project's root folder, create a file named <code>.env</code>.</p>
+</li>
+<li>
+<p>Copy and paste the following configuration, filling in your specific database details.  </p>
+<ul>
+<li>If using Postgres or MySQL:</li>
+</ul>
+</li>
+</ol>
+<p><div class="highlight"><pre><span></span><code># --- DATABASE CREDENTIALS ---
+DATABASE_CLIENT=postgres
+DATABASE_HOST=127.0.0.1
+DATABASE_PORT=5432
+DATABASE_NAME=dam_db
+DATABASE_USERNAME=postgres # Or your specific username
+DATABASE_PASSWORD=your_secret_password
+DATABASE_SSL=false
+
+# --- STRAPI SECURITY KEYS ---
+# Generate new random strings for these for better security
+APP_KEYS=key1,key2
+API_TOKEN_SALT=key3
+ADMIN_JWT_SECRET=key4
+JWT_SECRET=key5
+</code></pre></div>
+- If using default SQLite</p>
+<div class="highlight"><pre><span></span><code># Server
+HOST=0.0.0.0
+PORT=1337
+
+# Secrets
+APP_KEYS=tovPwRGkHeTLK3q0uvk52A==,DgVi77Toqz2S9ZmR2Dzzjg==,n5Smd6s99ZWALK+sQ0d/4A==,5x7qLHLw/qVIN9qisXumXw==
+API_TOKEN_SALT=I6ghT20G9ZguqWn+024a0Q==
+ADMIN_JWT_SECRET=rg7Nqpfysf269g/5PNSCgw==
+TRANSFER_TOKEN_SALT=h0cXzOQrBOg8OwQ235eC8w==
+ENCRYPTION_KEY=g6D/f5S82RXbYd28acoypw==
+
+# Database
+DATABASE_CLIENT=sqlite
+DATABASE_HOST=localhost
+DATABASE_PORT=5432
+DATABASE_NAME=
+DATABASE_USERNAME=
+DATABASE_PASSWORD=
+DATABASE_SSL=false
+DATABASE_FILENAME=F:/dam_data/db.sqlite 
+                    #Your specified path (eg: F:/dam_data) to 
+                    store colection&#39;s data, make sure the 
+                    path exist the file &#39;db.sqlite&#39; will be 
+                    created by strapi itself.
+JWT_SECRET=9d1ItcfHORdof5KoVUS0CA==
+</code></pre></div>
+<h3 id="step-4-create-your-data-folders">Step 4: <strong>Create Your Data Folders</strong><a class="headerlink" href="#step-4-create-your-data-folders" title="Permanent link">&para;</a></h3>
+<p>On your preferred internal or external drive (e.g., F:), you must manually create two empty folders. These are where your DAM will store its files.</p>
+<ol>
+<li><code>F:\dam_media_assets</code>
+    (For permanent, processed files).</li>
+<li><code>F:\dam_temp_uploads</code>
+    (A temporary staging area for your ingest script)</li>
+</ol>
+<hr />
+<h3 id="step-5-start-strapi"><strong>Step 5: Start Strapi</strong><a class="headerlink" href="#step-5-start-strapi" title="Permanent link">&para;</a></h3>
+<ol>
+<li>In your terminal, start the Strapi server:</li>
+</ol>
+<div class="highlight"><pre><span></span><code>npm run develop
+</code></pre></div>
+<ol>
+<li>
+<p>Your browser will open to <code>http://localhost:1337/admin</code>. Create your main administrator account.</p>
+</li>
+<li>
+<p>Note: Since we have already created your collections (Source, Category, Tag, and Media Asset), you can skip the step of building them in the Content-Type Builder. </p>
+</li>
+</ol>
+<hr />
+<h2 id="part-2-using-our-dam-digital-asset-manager"><strong>Part 2: Using our DAM (Digital asset manager):</strong><a class="headerlink" href="#part-2-using-our-dam-digital-asset-manager" title="Permanent link">&para;</a></h2>
+<p>Once the setup is complete, here's how you use your system day-to-day.</p>
+<h3 id="specify-location-to-store-digital-assets-media"><strong>Specify Location to store digital-assets (media)</strong><a class="headerlink" href="#specify-location-to-store-digital-assets-media" title="Permanent link">&para;</a></h3>
+<p>To specify the path or location to store the digital-media at a specific location.
+- Go to the file <code>.src/api/media-assets/content-types/media-asset/lifecycles.js</code>
+- Change the <code>ASSET_ROOT='your_specified_path'</code> (string).</p>
+<p><img alt="specify path" src="../assets/path-to-store.png" /></p>
+<hr />
+<p><strong>Here you also have to specify the path where your digital data is being stored, to perfom custom delete operation</strong></p>
+<ul>
+<li>Go to the file <code>.src/api/media-assets/controllers/media-assets.js</code></li>
+<li>Change the <code>ASSET_ROOT='your_specified_path'</code> (string).</li>
+</ul>
+<p><img alt="delete path set" src="../assets/delete-path-set.png" /></p>
+<hr />
+<ul>
+<li>
+<p><strong><em>If we are using SQLite we can specify to location to store SQLite file also at specified location</em></strong></p>
+</li>
+<li>
+<p>Go to <code>.env</code> file of strapi project.</p>
+</li>
+<li>Set your <code>DATABASE_FILENAME='your_specified_path</code> (the directories should be already created, <code>db.sqlite</code> file will be created by strapi itself).</li>
+</ul>
+<p><img alt="sqlite path" src="../assets/path-for-sqlite-env.png" /></p>
+<hr />
+<h3 id="manual-uploads"><strong>Manual Uploads:</strong><a class="headerlink" href="#manual-uploads" title="Permanent link">&para;</a></h3>
+<p>For adding single files, the process is simple and automated.</p>
+<ol>
+<li>In the Content Manager, click on the <code>Media Asset</code> collection.</li>
+<li>Click <strong>+ Create new entry</strong>.</li>
+<li>Use the <code>manual_upload</code> field to upload your file directly.</li>
+<li>Fill in the other details like <code>Source</code>, <code>Tags</code>, etc. The <code>AssetHash</code> and <code>RelativePath</code> fields can be left blank.</li>
+<li>Click <strong>Save</strong>.</li>
+</ol>
+<p>The lifecycles.js automation hook will take over in the background, calculate the hash, move the file to your permanent storage on the external drive, and fill in the final data.</p>
+<hr />
+<h3 id="automated-ingest-script"><strong>Automated Ingest Script:</strong><a class="headerlink" href="#automated-ingest-script" title="Permanent link">&para;</a></h3>
+<p>For processing files in bulk from sources like Pexels, you use your separate ingest script.</p>
+<ol>
+<li>Ensure your Strapi server is running.</li>
+<li>Open a new terminal and navigate to your ingest script's folder (eg: from where you are Injecting the data).</li>
+<li>Run the script: <code>npm start</code>.</li>
+</ol>
+<p>The script will automatically download files to your F:\dam_temp_uploads folder, send the data to the Strapi API, and the lifecycles.js hook will process and store them permanently.</p>
+<hr />
+<h2 id="part-3-the-api-endpoint-guide"><strong>Part 3: The API Endpoint Guide:</strong><a class="headerlink" href="#part-3-the-api-endpoint-guide" title="Permanent link">&para;</a></h2>
+<p>Here is a complete reference for all the standard and custom API endpoints we built.</p>
+<h3 id="setup-for-all-requests"><strong>Setup for all requests:</strong><a class="headerlink" href="#setup-for-all-requests" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Base URL:</strong> <code>http://localhost:1337</code></li>
+<li><strong>Create Asset:</strong> <code>POST /api/media-assets</code> (Used by your ingest script)</li>
+<li><strong>Read Asset:</strong> <code>GET /api/media-assets/:id</code></li>
+<li><strong>Update Asset:</strong> <code>PUT /api/media-assets/:id</code></li>
+<li><strong>Delete Asset:</strong> <code>DELETE /api/media-assets/:id</code></li>
+</ul>
+<hr />
+<h3 id="powerful-queries"><strong>Powerful Queries:</strong><a class="headerlink" href="#powerful-queries" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Get all images from any source (eg: Pexels), including their tags:</strong></li>
+</ul>
+<div class="highlight"><pre><span></span><code>GET /api/media-assets?filters[FileType][$eq]=image&amp;filters[source][Name][$eq]=Pexels&amp;populate=tags
+</code></pre></div>
+<ul>
+<li><strong>Search for any specific keyword (eg:"lion") in tags, description, or filename:</strong>
+<div class="highlight"><pre><span></span><code>/api/media-assets?filters[$or][0][tags][Name][$containsi]=lion&amp;filters[$or][1][Description][$containsi]=lion&amp;filters[$or][2][OriginalFileName][$containsi]=lion
+</code></pre></div></li>
+</ul>
+<hr />
+<h3 id="custom-bulk-operations"><strong>Custom Bulk Operations:</strong><a class="headerlink" href="#custom-bulk-operations" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Bulk Update by Filter: (eg: Update all assets from Pexels to have a new description)</strong>.<ul>
+<li><strong>Endpoint:</strong> <code>PUT /api/media-assets/bulk-update-by-filter</code></li>
+<li><strong>Authorization</strong> = <code>Bearer Token = your_token_here</code></li>
+<li><strong>Body:</strong> </li>
+</ul>
+</li>
+</ul>
+<div class="highlight"><pre><span></span><code>{
+    &quot;filters&quot;: { &quot;source&quot;: { &quot;Name&quot;: { &quot;$eq&quot;: &quot;Pexels&quot; } } },
+    &quot;data&quot;: { &quot;Description&quot;: &quot;This is a new description.&quot; }
+}
+</code></pre></div>
+<ul>
+<li><strong>Bulk Delete by Filter: (eg: Delete all assets created before 2025)</strong><ul>
+<li><strong>Endpoint:</strong> <code>POST /api/media-assets/bulk-delete-by-filter</code> (Remember we changed this to POST)</li>
+<li><strong>Authorization</strong> = <code>Bearer Token = your_token_here</code></li>
+<li><strong>Body:</strong></li>
+</ul>
+</li>
+</ul>
+<div class="highlight"><pre><span></span><code>{
+  &quot;filters&quot;: { &quot;createdAt&quot;: { &quot;$lt&quot;: &quot;2025-01-01&quot; } }
+}
+</code></pre></div>
+<ul>
+<li><strong>Delete all entries from media-assets</strong><ul>
+<li><strong>Endpoint:</strong> <code>DELETE http://localhost:1337/api/media-assets/purge-all</code></li>
+<li><strong>Authorization</strong> = <code>Bearer Token = your_token_here</code></li>
+<li><strong>Body:</strong></li>
+</ul>
+</li>
+</ul>
+<hr />
+<h2 id="automated-script-example-using-pexels-as-example"><strong>Automated Script example using Pexels as example:</strong><a class="headerlink" href="#automated-script-example-using-pexels-as-example" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code><span class="c1">// --- STRAPI INTEGRATION FUNCTIONS ---</span>
+
+<span class="cm">/**</span>
+<span class="cm"> * Finds a relational entry (tag, category, source) by name, or creates it if it doesn&#39;t exist.</span>
+<span class="cm"> * This allows our relational collections to grow dynamically.</span>
+<span class="cm"> * </span>
+<span class="cm"> * @param {string} apiSlug - The API slug for the collection (e.g., &#39;tags&#39;, &#39;categories&#39;, &#39;sources&#39;).</span>
+<span class="cm"> * @param {string} name - The name to look for (or create).</span>
+<span class="cm"> * @returns {Promise&lt;number|null&gt;} The ID of the Strapi entry or null if something goes wrong.</span>
+<span class="cm"> */</span>
+<span class="k">async</span><span class="w"> </span><span class="kd">function</span><span class="w"> </span><span class="nx">findOrCreate</span><span class="p">(</span><span class="nx">apiSlug</span><span class="p">,</span><span class="w"> </span><span class="nx">name</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="nx">name</span><span class="p">)</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="kc">null</span><span class="p">;</span>
+
+<span class="w">    </span><span class="kd">const</span><span class="w"> </span><span class="nx">findUrl</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="sb">`</span><span class="si">${</span><span class="nx">STRAPI_URL</span><span class="si">}</span><span class="sb">/api/</span><span class="si">${</span><span class="nx">apiSlug</span><span class="si">}</span><span class="sb">?filters[Name][$eq]=</span><span class="si">${</span><span class="nb">encodeURIComponent</span><span class="p">(</span><span class="nx">name</span><span class="p">)</span><span class="si">}</span><span class="sb">`</span><span class="p">;</span>
+<span class="w">    </span><span class="kd">const</span><span class="w"> </span><span class="nx">createUrl</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="sb">`</span><span class="si">${</span><span class="nx">STRAPI_URL</span><span class="si">}</span><span class="sb">/api/</span><span class="si">${</span><span class="nx">apiSlug</span><span class="si">}</span><span class="sb">`</span><span class="p">;</span>
+
+<span class="w">    </span><span class="k">try</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="c1">// Try to find the entry</span>
+<span class="w">        </span><span class="kd">const</span><span class="w"> </span><span class="nx">findResponse</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">axios</span><span class="p">.</span><span class="nx">get</span><span class="p">(</span><span class="nx">findUrl</span><span class="p">,</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="nx">headers</span><span class="o">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">Authorization</span><span class="o">:</span><span class="w"> </span><span class="sb">`Bearer </span><span class="si">${</span><span class="nx">STRAPI_API_TOKEN</span><span class="si">}</span><span class="sb">`</span><span class="w"> </span><span class="p">}</span>
+<span class="w">        </span><span class="p">});</span>
+
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nx">findResponse</span><span class="p">.</span><span class="nx">data</span><span class="p">.</span><span class="nx">data</span><span class="p">.</span><span class="nx">length</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mf">0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="c1">// If found, return its ID</span>
+<span class="w">            </span><span class="k">return</span><span class="w"> </span><span class="nx">findResponse</span><span class="p">.</span><span class="nx">data</span><span class="p">.</span><span class="nx">data</span><span class="p">[</span><span class="mf">0</span><span class="p">].</span><span class="nx">id</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+
+<span class="w">        </span><span class="c1">// If not found, create it</span>
+<span class="w">        </span><span class="kd">const</span><span class="w"> </span><span class="nx">createResponse</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">axios</span><span class="p">.</span><span class="nx">post</span><span class="p">(</span><span class="nx">createUrl</span><span class="p">,</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="nx">data</span><span class="o">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">Name</span><span class="o">:</span><span class="w"> </span><span class="nx">name</span><span class="w"> </span><span class="p">}</span>
+<span class="w">        </span><span class="p">},</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="nx">headers</span><span class="o">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">Authorization</span><span class="o">:</span><span class="w"> </span><span class="sb">`Bearer </span><span class="si">${</span><span class="nx">STRAPI_API_TOKEN</span><span class="si">}</span><span class="sb">`</span><span class="w"> </span><span class="p">}</span>
+<span class="w">        </span><span class="p">});</span>
+
+<span class="w">        </span><span class="nx">log</span><span class="p">(</span><span class="sb">`✨ Created new </span><span class="si">${</span><span class="nx">apiSlug</span><span class="p">.</span><span class="nx">slice</span><span class="p">(</span><span class="mf">0</span><span class="p">,</span><span class="w"> </span><span class="o">-</span><span class="mf">1</span><span class="p">)</span><span class="si">}</span><span class="sb">: &quot;</span><span class="si">${</span><span class="nx">name</span><span class="si">}</span><span class="sb">&quot;`</span><span class="p">);</span>
+<span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="nx">createResponse</span><span class="p">.</span><span class="nx">data</span><span class="p">.</span><span class="nx">data</span><span class="p">.</span><span class="nx">id</span><span class="p">;</span>
+
+<span class="w">    </span><span class="p">}</span><span class="w"> </span><span class="k">catch</span><span class="w"> </span><span class="p">(</span><span class="nx">error</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nx">log</span><span class="p">(</span><span class="sb">`⚠️ Could not find/create </span><span class="si">${</span><span class="nx">apiSlug</span><span class="p">.</span><span class="nx">slice</span><span class="p">(</span><span class="mf">0</span><span class="p">,</span><span class="w"> </span><span class="o">-</span><span class="mf">1</span><span class="p">)</span><span class="si">}</span><span class="sb"> &quot;</span><span class="si">${</span><span class="nx">name</span><span class="si">}</span><span class="sb">&quot;: </span><span class="si">${</span><span class="nx">error</span><span class="p">.</span><span class="nx">message</span><span class="si">}</span><span class="sb">`</span><span class="p">);</span>
+<span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="kc">null</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+
+<span class="cm">/**</span>
+<span class="cm"> * Main function that processes and sends a media asset to Strapi.</span>
+<span class="cm"> * </span>
+<span class="cm"> * @param {object} item - The item from the Pexels API.</span>
+<span class="cm"> * @param {string} tempFilePath - The local path to the downloaded media file.</span>
+<span class="cm"> * @param {string} type - Either &#39;image&#39; or &#39;video&#39;.</span>
+<span class="cm"> */</span>
+<span class="k">async</span><span class="w"> </span><span class="kd">function</span><span class="w"> </span><span class="nx">processAndSendAsset</span><span class="p">(</span><span class="nx">item</span><span class="p">,</span><span class="w"> </span><span class="nx">tempFilePath</span><span class="p">,</span><span class="w"> </span><span class="nx">type</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kd">const</span><span class="w"> </span><span class="nx">isPhoto</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">type</span><span class="w"> </span><span class="o">===</span><span class="w"> </span><span class="s1">&#39;image&#39;</span><span class="p">;</span>
+<span class="w">    </span><span class="kd">const</span><span class="w"> </span><span class="nx">apiUrlUpload</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="sb">`</span><span class="si">${</span><span class="nx">STRAPI_URL</span><span class="si">}</span><span class="sb">/api/upload`</span><span class="p">;</span>
+<span class="w">    </span><span class="kd">const</span><span class="w"> </span><span class="nx">apiUrlCreate</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="sb">`</span><span class="si">${</span><span class="nx">STRAPI_URL</span><span class="si">}</span><span class="sb">/api/media-assets`</span><span class="p">;</span>
+
+<span class="w">    </span><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">item</span><span class="p">);</span>
+
+<span class="w">    </span><span class="k">try</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="c1">// --- STEP 1: Upload the file to Strapi&#39;s Media Library ---</span>
+<span class="w">        </span><span class="kd">const</span><span class="w"> </span><span class="nx">form</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="ow">new</span><span class="w"> </span><span class="nx">FormData</span><span class="p">();</span>
+<span class="w">        </span><span class="nx">form</span><span class="p">.</span><span class="nx">append</span><span class="p">(</span><span class="s1">&#39;files&#39;</span><span class="p">,</span><span class="w"> </span><span class="nx">fs</span><span class="p">.</span><span class="nx">createReadStream</span><span class="p">(</span><span class="nx">tempFilePath</span><span class="p">));</span>
+
+<span class="w">        </span><span class="kd">const</span><span class="w"> </span><span class="nx">uploadResponse</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">axios</span><span class="p">.</span><span class="nx">post</span><span class="p">(</span><span class="nx">apiUrlUpload</span><span class="p">,</span><span class="w"> </span><span class="nx">form</span><span class="p">,</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="nx">headers</span><span class="o">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">                </span><span class="p">...</span><span class="nx">form</span><span class="p">.</span><span class="nx">getHeaders</span><span class="p">(),</span>
+<span class="w">                </span><span class="nx">Authorization</span><span class="o">:</span><span class="w"> </span><span class="sb">`Bearer </span><span class="si">${</span><span class="nx">STRAPI_API_TOKEN</span><span class="si">}</span><span class="sb">`</span>
+<span class="w">            </span><span class="p">}</span>
+<span class="w">        </span><span class="p">});</span>
+
+<span class="w">        </span><span class="kd">const</span><span class="w"> </span><span class="nx">uploadedFileId</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">uploadResponse</span><span class="p">.</span><span class="nx">data</span><span class="p">[</span><span class="mf">0</span><span class="p">].</span><span class="nx">id</span><span class="p">;</span>
+<span class="w">        </span><span class="nx">log</span><span class="p">(</span><span class="sb">`⬆️  File </span><span class="si">${</span><span class="nx">item</span><span class="p">.</span><span class="nx">id</span><span class="si">}</span><span class="sb"> uploaded to Strapi with temp ID: </span><span class="si">${</span><span class="nx">uploadedFileId</span><span class="si">}</span><span class="sb">`</span><span class="p">);</span>
+
+<span class="w">        </span><span class="c1">// --- STEP 2: Prepare metadata for the asset ---</span>
+<span class="w">        </span><span class="kd">const</span><span class="w"> </span><span class="nx">sourceId</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="nx">findOrCreate</span><span class="p">(</span><span class="s1">&#39;sources&#39;</span><span class="p">,</span><span class="w"> </span><span class="s1">&#39;Pexels&#39;</span><span class="p">);</span>
+
+<span class="w">        </span><span class="c1">// Generate tags from item.alt (for image) or from URL (for video)</span>
+<span class="w">        </span><span class="kd">const</span><span class="w"> </span><span class="nx">tags</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">isPhoto</span>
+<span class="w">            </span><span class="o">?</span><span class="w"> </span><span class="p">(</span><span class="nx">item</span><span class="p">.</span><span class="nx">alt</span><span class="o">?</span><span class="p">.</span><span class="nx">split</span><span class="p">(</span><span class="s1">&#39; &#39;</span><span class="p">)</span>
+<span class="w">                </span><span class="p">.</span><span class="nx">map</span><span class="p">(</span><span class="nx">tag</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="nx">tag</span><span class="p">.</span><span class="nx">toLowerCase</span><span class="p">().</span><span class="nx">replace</span><span class="p">(</span><span class="sr">/[^a-z0-9]/gi</span><span class="p">,</span><span class="w"> </span><span class="s1">&#39;&#39;</span><span class="p">))</span>
+<span class="w">                </span><span class="p">.</span><span class="nx">filter</span><span class="p">(</span><span class="nb">Boolean</span><span class="p">)</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="p">[])</span>
+<span class="w">            </span><span class="o">:</span><span class="w"> </span><span class="p">(</span><span class="nx">item</span><span class="p">.</span><span class="nx">url</span><span class="o">?</span><span class="p">.</span><span class="nx">split</span><span class="p">(</span><span class="s1">&#39;/&#39;</span><span class="p">)</span>
+<span class="w">                </span><span class="p">.</span><span class="nx">filter</span><span class="p">(</span><span class="nb">Boolean</span><span class="p">)</span>
+<span class="w">                </span><span class="p">.</span><span class="nx">slice</span><span class="p">(</span><span class="o">-</span><span class="mf">2</span><span class="p">,</span><span class="w"> </span><span class="o">-</span><span class="mf">1</span><span class="p">)[</span><span class="mf">0</span><span class="p">]</span>
+<span class="w">                </span><span class="p">.</span><span class="nx">split</span><span class="p">(</span><span class="s1">&#39;-&#39;</span><span class="p">)</span>
+<span class="w">                </span><span class="p">.</span><span class="nx">slice</span><span class="p">(</span><span class="mf">0</span><span class="p">,</span><span class="w"> </span><span class="o">-</span><span class="mf">1</span><span class="p">)</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="p">[]);</span>
+
+<span class="w">        </span><span class="c1">// Create or find tag and category IDs</span>
+<span class="w">        </span><span class="kd">const</span><span class="w"> </span><span class="nx">tagIds</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="k">await</span><span class="w"> </span><span class="nb">Promise</span><span class="p">.</span><span class="nx">all</span><span class="p">(</span><span class="nx">tags</span><span class="p">.</span><span class="nx">map</span><span class="p">(</span><span class="nx">name</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="nx">findOrCreate</span><span class="p">(</span><span class="s1">&#39;tags&#39;</span><span class="p">,</span><span class="w"> </span><span class="nx">name</span><span class="p">)))).</span><span class="nx">filter</span><span class="p">(</span><span class="nb">Boolean</span><span class="p">);</span>
+<span class="w">        </span><span class="kd">const</span><span class="w"> </span><span class="nx">categoryIds</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="k">await</span><span class="w"> </span><span class="nb">Promise</span><span class="p">.</span><span class="nx">all</span><span class="p">([</span><span class="s1">&#39;Stock Media&#39;</span><span class="p">].</span><span class="nx">map</span><span class="p">(</span><span class="nx">name</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="nx">findOrCreate</span><span class="p">(</span><span class="s1">&#39;categories&#39;</span><span class="p">,</span><span class="w"> </span><span class="nx">name</span><span class="p">)))).</span><span class="nx">filter</span><span class="p">(</span><span class="nb">Boolean</span><span class="p">);</span>
+
+<span class="w">        </span><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">sourceId</span><span class="p">,</span><span class="w"> </span><span class="nx">tagIds</span><span class="p">,</span><span class="w"> </span><span class="nx">categoryIds</span><span class="p">);</span>
+
+<span class="w">        </span><span class="c1">// Build metadata payload</span>
+<span class="w">        </span><span class="kd">const</span><span class="w"> </span><span class="nx">payload</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="nx">data</span><span class="o">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">                </span><span class="nx">OriginalFileName</span><span class="o">:</span><span class="w"> </span><span class="nx">path</span><span class="p">.</span><span class="nx">basename</span><span class="p">(</span><span class="nx">tempFilePath</span><span class="p">),</span>
+<span class="w">                </span><span class="nx">FileType</span><span class="o">:</span><span class="w"> </span><span class="nx">type</span><span class="p">,</span>
+<span class="w">                </span><span class="nx">Description</span><span class="o">:</span><span class="w"> </span><span class="nx">isPhoto</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="nx">item</span><span class="p">.</span><span class="nx">alt</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="sb">`Video by </span><span class="si">${</span><span class="nx">item</span><span class="p">.</span><span class="nx">user</span><span class="p">.</span><span class="nx">name</span><span class="si">}</span><span class="sb">`</span><span class="p">,</span>
+<span class="w">                </span><span class="nx">source</span><span class="o">:</span><span class="w"> </span><span class="nx">sourceId</span><span class="p">,</span>
+<span class="w">                </span><span class="nx">tags</span><span class="o">:</span><span class="w"> </span><span class="nx">tagIds</span><span class="p">,</span>
+<span class="w">                </span><span class="nx">categories</span><span class="o">:</span><span class="w"> </span><span class="nx">categoryIds</span><span class="p">,</span>
+<span class="w">                </span><span class="nx">ProcessingPath</span><span class="o">:</span><span class="w"> </span><span class="nx">uploadedFileId</span><span class="p">.</span><span class="nx">toString</span><span class="p">(),</span><span class="w"> </span><span class="c1">// Link to uploaded media</span>
+<span class="w">            </span><span class="p">},</span>
+<span class="w">        </span><span class="p">};</span>
+
+<span class="w">        </span><span class="c1">// --- STEP 3: Send metadata to Strapi ---</span>
+<span class="w">        </span><span class="k">await</span><span class="w"> </span><span class="nx">axios</span><span class="p">.</span><span class="nx">post</span><span class="p">(</span><span class="nx">apiUrlCreate</span><span class="p">,</span><span class="w"> </span><span class="nx">payload</span><span class="p">,</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="nx">headers</span><span class="o">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">Authorization</span><span class="o">:</span><span class="w"> </span><span class="sb">`Bearer </span><span class="si">${</span><span class="nx">STRAPI_API_TOKEN</span><span class="si">}</span><span class="sb">`</span><span class="w"> </span><span class="p">}</span>
+<span class="w">        </span><span class="p">});</span>
+
+<span class="w">        </span><span class="nx">log</span><span class="p">(</span><span class="sb">`✅ Strapi is now processing metadata for </span><span class="si">${</span><span class="nx">item</span><span class="p">.</span><span class="nx">id</span><span class="si">}</span><span class="sb">.`</span><span class="p">);</span>
+
+<span class="w">    </span><span class="p">}</span><span class="w"> </span><span class="k">catch</span><span class="w"> </span><span class="p">(</span><span class="nx">error</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="kd">const</span><span class="w"> </span><span class="nx">detailedError</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">JSON</span><span class="p">.</span><span class="nx">stringify</span><span class="p">(</span><span class="nx">error</span><span class="p">.</span><span class="nx">response</span><span class="o">?</span><span class="p">.</span><span class="nx">data</span><span class="p">,</span><span class="w"> </span><span class="kc">null</span><span class="p">,</span><span class="w"> </span><span class="mf">2</span><span class="p">);</span>
+<span class="w">        </span><span class="nx">log</span><span class="p">(</span><span class="sb">`❌ Failed to process asset </span><span class="si">${</span><span class="nx">item</span><span class="p">.</span><span class="nx">id</span><span class="si">}</span><span class="sb">. Full error: </span><span class="si">${</span><span class="nx">detailedError</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="nx">error</span><span class="p">.</span><span class="nx">message</span><span class="si">}</span><span class="sb">`</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span><span class="w"> </span><span class="k">finally</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="c1">// --- STEP 4: Delete the temp file from local disk ---</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nx">fs</span><span class="p">.</span><span class="nx">existsSync</span><span class="p">(</span><span class="nx">tempFilePath</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="k">await</span><span class="w"> </span><span class="nx">fsPromises</span><span class="p">.</span><span class="nx">unlink</span><span class="p">(</span><span class="nx">tempFilePath</span><span class="p">);</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>
+<p>The above is the example of how a script handles the full pipeline of media ingestion from Pexels API to Strapi — both the file and the metadata.</p>
+<ul>
+<li><strong>What it does:</strong><ul>
+<li>Downloads media from the Pexels API (outside this snippet).</li>
+<li>Uploads the media file to Strapi’s Media Library or at the temp path.</li>
+<li>Creates/fetches relational metadata:<ul>
+<li><code>Source</code> (e.g., "Pexels")</li>
+<li><code>Tags</code> (based on the image alt text or video URL just for example)</li>
+<li><code>Categories</code> (e.g., "Stock Media")</li>
+</ul>
+</li>
+<li>Posts all metadata along with a link to the uploaded media into a custom Strapi content type (<code>media-assets</code>).</li>
+<li>Cleans up the local file after uploading and saving metadata.</li>
+</ul>
+</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      <script id="__config" type="application/json">{"base": "..", "features": [], "search": "../assets/javascripts/workers/search.973d3a69.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.92b07e13.min.js"></script>
+      
+    
+  </body>
+</html>

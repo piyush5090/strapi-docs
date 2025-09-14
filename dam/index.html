@@ -1,0 +1,758 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../features/">
+      
+      
+        <link rel="next" href="../usage/">
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.18">
+    
+    
+      
+        <title>Overview - StrapI Docs</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.7e37652d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../css/custom.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#digital-asset-manager-dam-architecture-functionality-guide" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="StrapI Docs" class="md-header__button md-logo" aria-label="StrapI Docs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            StrapI Docs
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Overview
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="StrapI Docs" class="md-nav__button md-logo" aria-label="StrapI Docs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    StrapI Docs
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../features/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Features guide
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Our Project
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            Our Project
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    Overview
+    
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    Overview
+    
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#overview" class="md-nav__link">
+    <span class="md-ellipsis">
+      Overview
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-three-mainn-pillars-of-dam" class="md-nav__link">
+    <span class="md-ellipsis">
+      The Three mainn Pillars of DAM
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="The Three mainn Pillars of DAM">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#pillar-i-the-physical-storage-strategy-the-digital-warehouse" class="md-nav__link">
+    <span class="md-ellipsis">
+      Pillar I: The Physical Storage Strategy (The Digital Warehouse)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pillar-ii-the-database-structure-the-central-catalog" class="md-nav__link">
+    <span class="md-ellipsis">
+      Pillar II: The Database Structure (The Central Catalog)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pillar-iii-the-automation-engine" class="md-nav__link">
+    <span class="md-ellipsis">
+      Pillar III: The Automation Engine
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#collections-and-their-relations" class="md-nav__link">
+    <span class="md-ellipsis">
+      Collections and their Relations
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Collections and their Relations">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-hub-the-central-media-asset-collection" class="md-nav__link">
+    <span class="md-ellipsis">
+      The Hub: The central Media Asset collection:
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-spokes-the-source-category-and-tag-collections" class="md-nav__link">
+    <span class="md-ellipsis">
+      The Spokes: The Source, Category, and Tag collections:
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="The Spokes: The Source, Category, and Tag collections:">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-source-collection" class="md-nav__link">
+    <span class="md-ellipsis">
+      The Source Collection
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-category-and-tag-collections" class="md-nav__link">
+    <span class="md-ellipsis">
+      The Category and Tag Collections
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../usage/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Usage guide
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#overview" class="md-nav__link">
+    <span class="md-ellipsis">
+      Overview
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-three-mainn-pillars-of-dam" class="md-nav__link">
+    <span class="md-ellipsis">
+      The Three mainn Pillars of DAM
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="The Three mainn Pillars of DAM">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#pillar-i-the-physical-storage-strategy-the-digital-warehouse" class="md-nav__link">
+    <span class="md-ellipsis">
+      Pillar I: The Physical Storage Strategy (The Digital Warehouse)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pillar-ii-the-database-structure-the-central-catalog" class="md-nav__link">
+    <span class="md-ellipsis">
+      Pillar II: The Database Structure (The Central Catalog)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pillar-iii-the-automation-engine" class="md-nav__link">
+    <span class="md-ellipsis">
+      Pillar III: The Automation Engine
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#collections-and-their-relations" class="md-nav__link">
+    <span class="md-ellipsis">
+      Collections and their Relations
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Collections and their Relations">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-hub-the-central-media-asset-collection" class="md-nav__link">
+    <span class="md-ellipsis">
+      The Hub: The central Media Asset collection:
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-spokes-the-source-category-and-tag-collections" class="md-nav__link">
+    <span class="md-ellipsis">
+      The Spokes: The Source, Category, and Tag collections:
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="The Spokes: The Source, Category, and Tag collections:">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-source-collection" class="md-nav__link">
+    <span class="md-ellipsis">
+      The Source Collection
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-category-and-tag-collections" class="md-nav__link">
+    <span class="md-ellipsis">
+      The Category and Tag Collections
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="digital-asset-manager-dam-architecture-functionality-guide"><strong>Digital Asset Manager (DAM): Architecture &amp; Functionality Guide</strong><a class="headerlink" href="#digital-asset-manager-dam-architecture-functionality-guide" title="Permanent link">&para;</a></h1>
+<h2 id="overview"><strong>Overview</strong><a class="headerlink" href="#overview" title="Permanent link">&para;</a></h2>
+<p>The goal of this project was to create a powerful, scalable, and professional-grade Digital Asset Manager (DAM). The system is designed to efficiently store and manage a massive library of media files (potentially billions) from numerous different sources. The core requirements were:</p>
+<ul>
+<li><strong>Scalable Storage:</strong> The system must handle a huge volume of files without losing performance.</li>
+<li><strong>Powerful Querying:</strong> The system must be able to perform fast, complex searches to find any asset based on a wide range of criteria.</li>
+<li><strong>Flexibility:</strong> The system must be able to handle diverse types of metadata from different sources.</li>
+</ul>
+<hr />
+<h2 id="the-three-mainn-pillars-of-dam"><strong>The Three mainn Pillars of DAM</strong><a class="headerlink" href="#the-three-mainn-pillars-of-dam" title="Permanent link">&para;</a></h2>
+<h3 id="pillar-i-the-physical-storage-strategy-the-digital-warehouse"><strong>Pillar I:</strong> The Physical Storage Strategy (The Digital Warehouse)<a class="headerlink" href="#pillar-i-the-physical-storage-strategy-the-digital-warehouse" title="Permanent link">&para;</a></h3>
+<p>This is how we handle the physical files on your internal or external drive.</p>
+<ul>
+<li>
+<p><strong>SHA256 Hashing:</strong> Every single file that enters the system is given a unique "digital fingerprint" (a SHA256 hash) based on its content. This hash becomes the file's universal ID. This is a critical feature because it provides:</p>
+<ul>
+<li><strong>Automatic Deduplication:</strong> If you try to add the exact same file twice, it will produce the same hash. Our system recognizes this and will not save a second copy, saving enormous amounts of disk space.</li>
+</ul>
+</li>
+<li>
+<p><strong>Hashed Directory Structure:</strong> To avoid performance issues caused by having millions of files in one folder, we store files in a nested structure based on their hash. </p>
+</li>
+</ul>
+<p><img alt="folder structure" src="../assets/folder_structure.png" /></p>
+<hr />
+<h3 id="pillar-ii-the-database-structure-the-central-catalog"><strong>Pillar II: The Database Structure (The Central Catalog)</strong><a class="headerlink" href="#pillar-ii-the-database-structure-the-central-catalog" title="Permanent link">&para;</a></h3>
+<p>This is the "brain" of the system, designed for powerful and fast searching Strapi using a professional "Hub and Spoke" model.</p>
+<ul>
+<li>
+<p><strong>The Hub (Media Asset collection):</strong> This is the master catalog. Every file gets one entry here. It contains core, universal information like the AssetHash, OriginalFileName, Description, and FileType.</p>
+</li>
+<li>
+<p><strong>The Spokes (Relational Collections):</strong> These are separate, organized lists for Source, Category, and Tag. We link assets to these lists instead of using simple text fields.</p>
+</li>
+</ul>
+<details>
+  <summary>Pros of Using Relations (Our Approach):</summary>
+  <ul>
+    <li><strong>Guaranteed Data Integrity (No Mistakes):</strong> When we add a new asset, we select the Source (e.g., "Pexels") from a dropdown list...</li>
+    <li><strong>Incredibly Easy to Update:</strong> If you want to rename the "Stock Media" category...</li>
+    <li><strong>Efficient Storage & Faster Queries:</strong> Storing the text "Nature Photography" millions of times...</li>
+    <li><strong>Extensible & Scalable:</strong> You can add more information about a category or source...</li>
+  </ul>
+</details>
+
+<details>
+  <summary>Cons of Using Relations (Our Approach):</summary>
+  <ul>
+    <li><strong>Guaranteed Data Inconsistency: </strong> Our database would inevitably fill with typos and variations ("Pexels," "pexels"), making your search results wrong and your data unreliable.</li>
+    <li><strong>Huge Data Redundancy:</strong> We would waste enormous amounts of disk space storing the same text over and over.</li>
+    <li><strong>Inflexible Structure:</strong> We can't add more details about a source or tag.</li>
+  </ul>
+</details>
+
+<h3 id="pillar-iii-the-automation-engine"><strong>Pillar III: The Automation Engine</strong><a class="headerlink" href="#pillar-iii-the-automation-engine" title="Permanent link">&para;</a></h3>
+<p>This is how data gets into the system efficiently and intelligently.</p>
+<ul>
+<li>
+<p><strong>The Ingest Script:</strong> A standalone Node.js application that fetches files and metadata from external sources (like the Pexels API). It is designed to be a "smart sender."</p>
+</li>
+<li>
+<p><strong>The "Find or Create" Logic:</strong> To handle new tags and categories automatically, the script first asks Strapi, "Do you have a tag named 'skyscraper'?" If yes, it uses its ID. If no, it tells Strapi to create it and then uses the new ID. This allows your organizational system to grow dynamically without creating duplicates.</p>
+</li>
+<li>
+<p><strong>The Two-Step API Upload:</strong> To ensure reliability, the script first uploads the physical file to Strapi's built-in Media Library and gets a temporary ID. It then sends a second request to our Media Asset endpoint with all the rich metadata, including that temporary file ID.</p>
+</li>
+<li>
+<p><strong>The Strapi Automation Hook (lifecycles.js):</strong> This is the final piece of the engine. This code, running inside Strapi, automatically triggers when it receives the metadata. It finds the fields from the data payload and create entry in the collection.</p>
+</li>
+</ul>
+<hr />
+<h2 id="collections-and-their-relations"><strong>Collections and their Relations</strong><a class="headerlink" href="#collections-and-their-relations" title="Permanent link">&para;</a></h2>
+<p>We have created a total of four collections, designed to work together in a powerful "Hub and Spoke" model.</p>
+<h3 id="the-hub-the-central-media-asset-collection"><strong>The Hub:</strong> The central <strong>Media Asset</strong> collection:<a class="headerlink" href="#the-hub-the-central-media-asset-collection" title="Permanent link">&para;</a></h3>
+<p>This is our master catalog. Every single physical file in your system has exactly one entry in this collection. It holds the core, universal information that applies to every asset.</p>
+<ul>
+<li><strong>Key Fields:</strong> <em>AssetHash</em>, <em>OriginalFileName</em>, <em>Description</em>, <em>FileType</em>.</li>
+<li><strong>How it Performs:</strong> This table is the main target of your queries. It's designed to be the central point of reference for every search.</li>
+</ul>
+<hr />
+<h3 id="the-spokes-the-source-category-and-tag-collections"><strong>The Spokes:</strong> The <em>Source</em>, <em>Category</em>, and <em>Tag</em> collections:<a class="headerlink" href="#the-spokes-the-source-category-and-tag-collections" title="Permanent link">&para;</a></h3>
+<p>These are the collections that give our DAM its organizational power. We use them to categorize and tag your assets.</p>
+<h4 id="the-source-collection"><strong><em>The Source Collection</em></strong><a class="headerlink" href="#the-source-collection" title="Permanent link">&para;</a></h4>
+<ul>
+<li><strong>Purpose:</strong> To track where an asset came from.</li>
+<li><strong>Relationship:</strong> A Media Asset can have only one Source. This is a <strong>"one-to-many"</strong> relationship (one source can have many assets).</li>
+<li><strong>How it Performs:</strong> When we want to find all assets from a particular source, The database first finds the single ID for that source in this small, fast table, and then efficiently finds all the Media Asset records linked to that ID.</li>
+</ul>
+<hr />
+<h4 id="the-category-and-tag-collections"><strong><em>The Category and Tag Collections</em></strong><a class="headerlink" href="#the-category-and-tag-collections" title="Permanent link">&para;</a></h4>
+<ul>
+<li><strong>Purpose:</strong> To apply broad classifications (Category) and specific, granular keywords (Tag).</li>
+<li><strong>Relationship:</strong> A Media Asset can have many Categories and many Tags. This is a "many-to-many" relationship.</li>
+<li><strong>How it Performs:</strong> This is the key to our powerful "lion" search. When we search for assets tagged "lion," the database performs a highly optimized lookup in the small Tag table, gets the ID for "lion," and then uses a special, high-speed "join table" to instantly find every single Media Asset linked to it. This is far more efficient than searching through text in every description. But we can also perform search operation based on any keyword presnent in any entry's Description.</li>
+</ul>
+<hr />
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      <script id="__config" type="application/json">{"base": "..", "features": [], "search": "../assets/javascripts/workers/search.973d3a69.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.92b07e13.min.js"></script>
+      
+    
+  </body>
+</html>
